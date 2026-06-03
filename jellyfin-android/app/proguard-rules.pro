@@ -1,0 +1,6 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class com.jellyfin.material.api.models.** { *; }
+-keep class com.jellyfin.material.api.PlaybackInfo { *; }
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**
